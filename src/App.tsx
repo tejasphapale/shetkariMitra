@@ -20,7 +20,7 @@ export default function App() {
   return (
     <LanguageProvider>
       <AppProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.PROD ? '/shetkariMitra' : '/'}>
           <Routes>
             <Route element={<MainLayout />}>
               <Route path="/" element={<Home />} />
